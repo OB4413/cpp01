@@ -1,0 +1,19 @@
+#include <iostream>
+
+int main(){
+	std::string str = "HI THIS IS BRAIN";
+	std::string *stringPTR = &str;
+	std::string &stringREF = str;
+
+	std::cout << "print the address:" << std::endl;
+
+	std::cout << "address of string " << &str << std::endl;
+	std::cout << "address of stringPTR " << stringPTR << std::endl;
+	std::cout << "address of stringREF " << &stringREF << std::endl;
+
+	std::cout << "print the value:" << std::endl;
+
+	std::cout << "value of string " << str << std::endl;
+	std::cout << "value of stringPTR " << *stringPTR << std::endl;
+	std::cout << "value of stringREF " << stringREF << std::endl;
+}
